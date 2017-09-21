@@ -1,3 +1,5 @@
+Taken from [Google's AngularJS Guideline!](https://google.github.io/styleguide/angularjs-google-style.html)
+
 1 Angular Language Rules
 
 Manage dependencies with Closure's goog.require and goog.provide
