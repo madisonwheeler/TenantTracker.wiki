@@ -1,5 +1,5 @@
-We used Google’s AngularJS Style Guide as an **AngularJS coding standard**, which can be viewed here: https://google.github.io/styleguide/angularjs-google-style.html. 
+Google’s AngularJS Style Guide is Tenant Tracker's **AngularJS coding standard**, which can be viewed here: https://google.github.io/styleguide/angularjs-google-style.html. 
 
-We used Google’s General JavaScript Style Guide for a **NodeJS coding standard**, which can be viewed here: https://google.github.io/styleguide/jsguide.html. 
+Google’s General JavaScript Style Guide is Tenant Tracker's **NodeJS coding standard**, which can be viewed here: https://google.github.io/styleguide/jsguide.html. 
 
-We used Google’s HTML/CSS Style Guide as **HTML/CSS coding standard**, which can be viewed here: https://google.github.io/styleguide/htmlcssguide.html.
+Google’s HTML/CSS Style Guide is Tenant Tracker's **HTML/CSS coding standard**, which can be viewed here: https://google.github.io/styleguide/htmlcssguide.html.
