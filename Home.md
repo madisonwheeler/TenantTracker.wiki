@@ -1,23 +1,21 @@
-Tenant Tracker Installation / Running Instructions
+_Welcome to Tenant Tracker! This application should be run using a command-line interface (CLI) in a Unix operating system._
 
-Welcome to Tenant Tracker! This application should be run using a command-line interface (CLI) in a Unix operating system.
+**Installation / Run Steps:**
 
-Installation / Run Steps:
-
-Navigate to the Tenant Tracker folder in a CLI (Command-line interface)
+**1.** Navigate to the Tenant Tracker folder in a CLI (Command-line interface)
  
-Install required dependencies using the following commands:
+**2.** Install required dependencies using the following commands:
 sudo npm install npm -g
 npm install
 bower install
 
-To start the application use the following command:
+**3.** To start the application use the following command:
 npm start 
  
-After using npm start, enter localhost:8080 in the address bar of any web browser in your Unix environment to view the application.
+**4.** After using npm start, enter localhost:8080 in the address bar of any web browser in your Unix environment to view the application.
 
 
-Below, directions on how to use each feature are outlined:
+**Below, directions on how to use each feature are outlined:**
 
 Landlord Sign Up: Before using Tenant Tracker you must register for an account. If you are a landlord, select the Landlord Register button on the homepage to register for an account. Enter your personal information and address. In the future, any tenants who would like to register to your property must use the same exact address. By pressing the submit button, you will be successfully registered and brought to the Landlord Login page.
  
